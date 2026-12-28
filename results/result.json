@@ -1,0 +1,17 @@
+{
+ "name": "pcd4_voxelrcnn",
+ "group": "P4_LIDAR",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, Car 3D AP above 1 %",
+ "metric": "Car 3D AP R40 at IoU 0.7, moderate (%)",
+ "value": 88.76,
+ "chance": 1.0,
+ "first10_loss": 1.70359,
+ "last10_loss": 0.74913,
+ "gpu_h": 0.538,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 16:39",
+ "notes": "Voxel R-CNN (Deng et al. 2021), Car only; OpenPCDet voxel_rcnn_car.yaml, 10 epochs, batch 4, no road planes; easy / moderate / hard 96.1550 / 88.7566 / 86.1280; seed 777"
+}
